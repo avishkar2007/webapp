@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Armory AI | Next-Gen Autonomous AI Agent Infrastructure</title>
+  
+  <!-- SEO Metadata -->
+  <meta name="description" content="Armory provides premium enterprise-grade infrastructure to design, deploy, and scale autonomous AI workflows. Experience visual canvas orchestration, SLA monitoring, and matrix-driven pricing.">
+  <meta name="keywords" content="AI platform, autonomous agents, AI workflow builder, enterprise AI, Armory AI, AI scaling">
+  <meta name="author" content="Armory AI">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://armory.ai/">
+  <meta property="og:title" content="Armory AI | Next-Gen Autonomous AI Agent Infrastructure">
+  <meta property="og:description" content="Armory provides premium enterprise-grade infrastructure to design, deploy, and scale autonomous AI workflows.">
+  <meta property="og:image" content="assets/svgs/cube-16-solid.svg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://armory.ai/">
+  <meta property="twitter:title" content="Armory AI | Next-Gen Autonomous AI Agent Infrastructure">
+  <meta property="twitter:description" content="Armory provides premium enterprise-grade infrastructure to design, deploy, and scale autonomous AI workflows.">
+
+  <!-- Google Fonts: Inter and JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Initial Orchestration Loader -->
+  <div id="initial-loader" class="loader-overlay">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#hero" class="logo" id="logo-link">
+        <svg class="logo-icon" viewBox="0 0 24 24" width="20" height="20">
+          <path fill="currentColor" d="M12 2L2 22h9V12h2v10h9L12 2z"/>
+        </svg>
+        <span class="logo-text">armory</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="#hero" id="nav-home">Home</a>
+        <a href="#case-studies" id="nav-cases">Case Studies</a>
+        <a href="#bento-features" id="nav-features">Features</a>
+        <a href="#pricing" id="nav-pricing">Pricing</a>
+        <a href="#faq" id="nav-faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#pricing" class="btn btn-secondary btn-sm" id="btn-header-cta">Access Platform</a>
+        <button class="hamburger-menu" id="hamburger-toggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav">
+    <nav class="mobile-nav-links">
+      <a href="#hero" class="mobile-link" id="mob-home">Home</a>
+      <a href="#case-studies" class="mobile-link" id="mob-cases">Case Studies</a>
+      <a href="#bento-features" class="mobile-link" id="mob-features">Features</a>
+      <a href="#pricing" class="mobile-link" id="mob-pricing">Pricing</a>
+      <a href="#faq" class="mobile-link" id="mob-faq">FAQ</a>
+      <a href="#pricing" class="btn btn-primary" id="mob-cta">Access Platform</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section id="hero" class="dark-section hero-section animate-on-load">
+      <div class="container hero-container">
+        <div class="badge hero-badge">SYSTEMS // V0.2.6</div>
+        <h1 class="hero-title">Perplexity for unmatched precision. Build agents that don't just process, they understand.</h1>
+        <p class="hero-description">Unlock the full potential of LLM-native workflows. Our infrastructure ensures low latency and high-fidelity output for every request.</p>
+        
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary" id="btn-hero-primary">Deploy Agent</a>
+          <a href="#bento-features" class="btn btn-secondary" id="btn-hero-secondary">Explore Telemetry</a>
+        </div>
+
+        <!-- Hero Graphic grid/canvas layout simulation -->
+        <div class="hero-grid-showcase">
+          <div class="grid-card">
+            <img src="assets/svgs/cog-8-tooth.svg" class="grid-card-icon" alt="Secure Guard Icon">
+            <h3>Secure Guard</h3>
+            <p>We fortify your AI deployments with robust security protocols. Our team ensures every model adheres to strict data privacy standards.</p>
+          </div>
+          <div class="grid-card">
+            <img src="assets/svgs/arrow-path.svg" class="grid-card-icon" alt="Agent Build Icon">
+            <h3>Agent Build</h3>
+            <p>Tailored AI agents designed for your specific needs. We develop custom logic and workflows that integrate deeply with your existing tools.</p>
+          </div>
+          <div class="grid-card">
+            <img src="assets/svgs/arrow-trending-up.svg" class="grid-card-icon" alt="Cloud Scale Icon">
+            <h3>Cloud Scale</h3>
+            <p>Infrastructure optimization for high-traffic AI apps. We ensure your systems remain fast, responsive, and ready for any level of demand.</p>
+          </div>
+          <div class="grid-card">
+            <img src="assets/svgs/cube-16-solid.svg" class="grid-card-icon" alt="Data Mining Icon">
+            <h3>Data Mining</h3>
+            <p>Transform raw information into actionable intelligence. We build the pipelines and vector stores that power your organization's future.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Case Studies -->
+    <section id="case-studies" class="light-section cases-section">
+      <div class="container">
+        <div class="badge dark-badge">// CASE STUDIES</div>
+        <h2 class="section-title text-dark">Proven neural solutions</h2>
+        <p class="section-subtitle text-dark-muted">We partner with industry leaders to deploy bespoke AI agents that solve complex operational hurdles and drive measurable growth.</p>
+        
+        <div class="cases-layout">
+          <!-- Case Cards (Left Side) -->
+          <div class="cases-visual-column">
+            <div class="case-visual-item active" data-case="cigna">
+              <div class="case-logo">cigna</div>
+            </div>
+            <div class="case-visual-item" data-case="aetna">
+              <div class="case-logo">aetna</div>
+            </div>
+            <div class="case-visual-item" data-case="anthem">
+              <div class="case-logo">Anthem</div>
+            </div>
+          </div>
+          
+          <!-- Case Descriptions (Right Side) -->
+          <div class="cases-desc-column">
+            <div class="case-detail-block active" id="case-cigna">
+              <span class="case-year">//2026</span>
+              <h3>Cigna Smart Health Systems</h3>
+              <p>Revolutionizing patient care through predictive analytics and seamless AI-driven diagnostic integration tools.</p>
+              <a href="#" class="case-arrow-link" aria-label="Read Cigna case study"><img src="assets/svgs/chevron-right.svg" alt=""></a>
+            </div>
+            <div class="case-detail-block" id="case-aetna">
+              <span class="case-year">//2026</span>
+              <h3>Aetna Health Data Ecosystem</h3>
+              <p>We automated Aetna's member data management using secure AI to provide personalized care and clinical insights.</p>
+              <a href="#" class="case-arrow-link" aria-label="Read Aetna case study"><img src="assets/svgs/chevron-right.svg" alt=""></a>
+            </div>
+            <div class="case-detail-block" id="case-anthem">
+              <span class="case-year">//2026</span>
+              <h3>Anthem Neural Care Network</h3>
+              <p>We deployed a custom LLM to automate Anthem's provider relations, reducing ticket latency by eighty-five percent.</p>
+              <a href="#" class="case-arrow-link" aria-label="Read Anthem case study"><img src="assets/svgs/chevron-right.svg" alt=""></a>
+            </div>
+            <div class="cases-more-btn-container">
+              <a href="#" class="btn btn-secondary btn-dark-outline" id="btn-more-cases">
+                <img src="assets/svgs/cube-16-solid.svg" class="btn-icon" alt="">
+                More Projects
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Canvas Visual representation -->
+    <section id="canvas-designer" class="dark-section canvas-section">
+      <div class="container">
+        <h2 class="canvas-title">Build logic at scale</h2>
+        <p class="canvas-subtitle">Design, deploy, and manage sophisticated AI workflows through an intuitive visual interface. No complex coding—just pure logic.</p>
+        
+        <!-- Interactive node flow graph mock -->
+        <div class="node-canvas-container">
+          <div class="canvas-sidebar">
+            <div class="sidebar-tab active">AI AGENT</div>
+            <div class="sidebar-tab">AI CHAT</div>
+            <div class="stack-box">
+              <span class="stack-label">STACK</span>
+              <div class="stack-grid">
+                <button class="stack-btn"><img src="assets/svgs/cog-8-tooth.svg" alt=""></button>
+                <button class="stack-btn"><img src="assets/svgs/arrow-path.svg" alt=""></button>
+                <button class="stack-btn"><img src="assets/svgs/cube-16-solid.svg" alt=""></button>
+                <button class="stack-btn"><img src="assets/svgs/search.svg" alt=""></button>
+                <button class="stack-btn"><img src="assets/svgs/link-solid.svg" alt=""></button>
+                <button class="stack-btn">+</button>
+              </div>
+            </div>
+            <div class="canvas-sidebar-footer">AUTO</div>
+          </div>
+          
+          <div class="canvas-grid-bg">
+            <div class="workflow-nodes">
+              <!-- Node 1 -->
+              <div class="node" style="left: 10%; top: 25%;">
+                <div class="node-icon-wrapper"><img src="assets/svgs/link-solid.svg" alt=""></div>
+                <div class="node-info">
+                  <span class="node-name">Email Trigger</span>
+                  <span class="node-sub">(IMAP) - 1 item</span>
+                </div>
+              </div>
+              
+              <!-- Node 2 -->
+              <div class="node" style="left: 35%; top: 25%;">
+                <div class="node-icon-wrapper"><img src="assets/svgs/cog-8-tooth.svg" alt=""></div>
+                <div class="node-info">
+                  <span class="node-name">Edit Fields</span>
+                  <span class="node-sub">Manual - 1 item</span>
+                </div>
+              </div>
+              
+              <!-- Node 3 (Active) -->
+              <div class="node active-node" style="left: 60%; top: 25%;">
+                <div class="node-icon-wrapper"><img src="assets/svgs/arrow-trending-up.svg" alt=""></div>
+                <div class="node-info">
+                  <span class="node-name">AI Agent</span>
+                  <span class="node-sub">Tools Agent - 1 item</span>
+                </div>
+              </div>
+
+              <!-- Connecting Line Graphics (via HTML/CSS flex connection simulation) -->
+              <div class="canvas-connections"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="canvas-features">
+          <div class="canvas-feature-item">
+            <img src="assets/svgs/search.svg" alt="Infinite Canvas Icon">
+            <h3>Infinite Visual Canvas</h3>
+            <p>Map out multi-step agent behaviors on a high-precision grid. Drag and drop triggers, logic gates, and actions to craft custom paths.</p>
+          </div>
+          <div class="canvas-feature-item">
+            <img src="assets/svgs/arrow-path.svg" alt="Autonomous Icon">
+            <h3>Autonomous Execution</h3>
+            <p>Run complex decision trees without manual intervention. Our engine handles conditional branching and error recovery automatically.</p>
+          </div>
+          <div class="canvas-feature-item">
+            <img src="assets/svgs/cog-8-tooth.svg" alt="Encryption Icon">
+            <h3>End-to-End Encryption</h3>
+            <p>Every node and data transfer is shielded by industrial-grade security. Maintain total control over your organizational data flow.</p>
+          </div>
+          <div class="canvas-feature-item">
+            <img src="assets/svgs/cube-16-solid.svg" alt="Stack Icon">
+            <h3>Production-Ready Stack</h3>
+            <p>Connect core business platforms and internal services through secure APIs with high scalability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Bento Grid to Accordion Component (Feature 2) -->
+    <section id="bento-features" class="dark-section bento-section">
+      <div class="container">
+        <div class="badge">// PRODUCT STATISTICS</div>
+        <h2 class="bento-headline">Engineered for autonomy</h2>
+        <p class="bento-subtext">Go beyond simple chat interfaces. Armory provides the underlying architecture to build, test, and scale enterprise-grade agents.</p>
+
+        <!-- Bento Grid: Visible on Desktop -->
+        <div class="bento-grid-wrapper" id="bento-grid">
+          
+          <!-- Card 1: System Load -->
+          <div class="bento-node active" data-index="0" id="bento-card-0">
+            <div class="bento-header">
+              <div class="bento-title-block">
+                <img src="assets/svgs/cog-8-tooth.svg" class="bento-icon" alt="">
+                <span>System Load</span>
+              </div>
+              <span class="bento-metric-val">98.7%</span>
+            </div>
+            <p class="bento-subtitle">Active neural processing</p>
+            <div class="bento-content gauge-container">
+              <div class="gauge-dial">
+                <svg class="gauge-svg" viewBox="0 0 100 50">
+                  <path class="gauge-bg" d="M 10 50 A 40 40 0 0 1 90 50" fill="none" stroke-width="8"></path>
+                  <path class="gauge-fill" d="M 10 50 A 40 40 0 0 1 90 50" fill="none" stroke-width="8" stroke-dasharray="126" stroke-dashoffset="20"></path>
+                </svg>
+                <div class="gauge-center-text">
+                  <span class="gauge-num">15</span>
+                  <span class="gauge-lbl">Core Systems</span>
+                </div>
+              </div>
+              <div class="gauge-meta">
+                <div><span>99%</span><span>CACHE</span></div>
+                <div><span>6M</span><span>UPTIME</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: SLA Response -->
+          <div class="bento-node" data-index="1" id="bento-card-1">
+            <div class="bento-header">
+              <div class="bento-title-block">
+                <img src="assets/svgs/arrow-path.svg" class="bento-icon" alt="">
+                <span>SLA Response</span>
+              </div>
+              <span class="bento-metric-val">99.99%</span>
+            </div>
+            <p class="bento-subtitle">Global uptime monitoring</p>
+            <div class="bento-content bar-chart-container">
+              <div class="bar-chart-y-line"><span>SLA 99%</span></div>
+              <div class="bar-chart">
+                <div class="bar" style="--height: 60%"></div>
+                <div class="bar" style="--height: 50%"></div>
+                <div class="bar" style="--height: 80%"></div>
+                <div class="bar active" style="--height: 98%"></div>
+                <div class="bar" style="--height: 70%"></div>
+                <div class="bar" style="--height: 55%"></div>
+                <div class="bar" style="--height: 45%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Token Usage -->
+          <div class="bento-node" data-index="2" id="bento-card-2">
+            <div class="bento-header">
+              <div class="bento-title-block">
+                <img src="assets/svgs/search.svg" class="bento-icon" alt="">
+                <span>Token Usage</span>
+              </div>
+              <span class="bento-metric-val">8.4M</span>
+            </div>
+            <p class="bento-subtitle">Monthly volume throughput</p>
+            <div class="bento-content speed-dial-container">
+              <div class="speed-dial">
+                <div class="speed-dial-value">345</div>
+                <div class="speed-meta">
+                  <div><span>152</span><span>TOTAL QUERIES</span></div>
+                  <div><span>115</span><span>ACTIVE NODES</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Growth Vector -->
+          <div class="bento-node" data-index="3" id="bento-card-3">
+            <div class="bento-header">
+              <div class="bento-title-block">
+                <img src="assets/svgs/arrow-trending-up.svg" class="bento-icon" alt="">
+                <span>Growth Vector</span>
+              </div>
+              <span class="bento-metric-val">99.98%</span>
+            </div>
+            <p class="bento-subtitle">Efficiency gains over 30 days</p>
+            <div class="bento-content growth-container">
+              <div class="growth-percent">82%</div>
+              <div class="growth-label">NET GROWTH</div>
+              <p class="growth-desc">Optimizing neural weights for output.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Accordion Layout: Visible on Mobile -->
+        <div class="accordion-wrapper" id="mobile-accordion">
+          
+          <!-- Panel 1 -->
+          <div class="accordion-item">
+            <button class="accordion-header expanded" data-index="0" id="accordion-hdr-0">
+              <div class="accordion-header-title">
+                <img src="assets/svgs/cog-8-tooth.svg" class="accordion-icon" alt="">
+                <span>System Load</span>
+              </div>
+              <div class="accordion-header-actions">
+                <span class="accordion-badge">98.7%</span>
+                <span class="accordion-toggle-icon"></span>
+              </div>
+            </button>
+            <div class="accordion-panel" id="accordion-pnl-0">
+              <div class="accordion-panel-content">
+                <p class="accordion-subtitle">Active neural processing</p>
+                <div class="gauge-container">
+                  <div class="gauge-dial">
+                    <div class="gauge-center-text">
+                      <span class="gauge-num">15</span>
+                      <span class="gauge-lbl">Core Systems</span>
+                    </div>
+                  </div>
+                  <div class="gauge-meta">
+                    <div><span>99%</span><span>CACHE</span></div>
+                    <div><span>6M</span><span>UPTIME</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2 -->
+          <div class="accordion-item">
+            <button class="accordion-header" data-index="1" id="accordion-hdr-1">
+              <div class="accordion-header-title">
+                <img src="assets/svgs/arrow-path.svg" class="accordion-icon" alt="">
+                <span>SLA Response</span>
+              </div>
+              <div class="accordion-header-actions">
+                <span class="accordion-badge">99.99%</span>
+                <span class="accordion-toggle-icon"></span>
+              </div>
+            </button>
+            <div class="accordion-panel" id="accordion-pnl-1">
+              <div class="accordion-panel-content">
+                <p class="accordion-subtitle">Global uptime monitoring</p>
+                <div class="bar-chart-container">
+                  <div class="bar-chart-y-line"><span>SLA 99%</span></div>
+                  <div class="bar-chart">
+                    <div class="bar" style="--height: 60%"></div>
+                    <div class="bar" style="--height: 50%"></div>
+                    <div class="bar" style="--height: 80%"></div>
+                    <div class="bar active" style="--height: 98%"></div>
+                    <div class="bar" style="--height: 70%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3 -->
+          <div class="accordion-item">
+            <button class="accordion-header" data-index="2" id="accordion-hdr-2">
+              <div class="accordion-header-title">
+                <img src="assets/svgs/search.svg" class="accordion-icon" alt="">
+                <span>Token Usage</span>
+              </div>
+              <div class="accordion-header-actions">
+                <span class="accordion-badge">8.4M</span>
+                <span class="accordion-toggle-icon"></span>
+              </div>
+            </button>
+            <div class="accordion-panel" id="accordion-pnl-2">
+              <div class="accordion-panel-content">
+                <p class="accordion-subtitle">Monthly volume throughput</p>
+                <div class="speed-dial-container">
+                  <div class="speed-dial">
+                    <div class="speed-dial-value">345</div>
+                    <div class="speed-meta">
+                      <div><span>152</span><span>TOTAL QUERIES</span></div>
+                      <div><span>115</span><span>ACTIVE NODES</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 4 -->
+          <div class="accordion-item">
+            <button class="accordion-header" data-index="3" id="accordion-hdr-3">
+              <div class="accordion-header-title">
+                <img src="assets/svgs/arrow-trending-up.svg" class="accordion-icon" alt="">
+                <span>Growth Vector</span>
+              </div>
+              <div class="accordion-header-actions">
+                <span class="accordion-badge">99.98%</span>
+                <span class="accordion-toggle-icon"></span>
+              </div>
+            </button>
+            <div class="accordion-panel" id="accordion-pnl-3">
+              <div class="accordion-panel-content">
+                <p class="accordion-subtitle">Efficiency gains over 30 days</p>
+                <div class="growth-container">
+                  <div class="growth-percent">82%</div>
+                  <div class="growth-label">NET GROWTH</div>
+                  <p class="growth-desc">Optimizing neural weights for output.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 5: Our Approach -->
+    <section id="approach" class="light-section approach-section">
+      <div class="container approach-container">
+        <!-- Left Side: Large graphic of abstract eye -->
+        <div class="approach-visual-column">
+          <div class="eye-pattern-canvas">
+            <div class="eye-pupil"></div>
+            <div class="eye-scan-line"></div>
+          </div>
+        </div>
+        
+        <!-- Right Side: Details -->
+        <div class="approach-text-column">
+          <div class="badge dark-badge">// OUR APPROACH</div>
+          <h2 class="section-title text-dark">Built for the long term</h2>
+          <p class="section-subtitle text-dark-muted">We don't just ship code; we architect neural ecosystems. Our approach combines rigorous testing with rapid deployment cycles.</p>
+          
+          <div class="approach-list">
+            <div class="approach-item">
+              <img src="assets/svgs/arrow-trending-up.svg" alt="Prime Logic Icon">
+              <h3>Prime Logic</h3>
+              <p>We prioritize high-fidelity model alignment to ensure your agents deliver consistent results.</p>
+            </div>
+            <div class="approach-item">
+              <img src="assets/svgs/search.svg" alt="Total Clarity Icon">
+              <h3>Total Clarity</h3>
+              <p>Gain full observability into how your data is processed, indexed, and retrieved by your AI.</p>
+            </div>
+            <div class="approach-item">
+              <img src="assets/svgs/cog-8-tooth.svg" alt="Fast Cycles Icon">
+              <h3>Fast Cycles</h3>
+              <p>Transition from prototype to production in weeks, not months, with our pre-built frameworks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Autonomy Tabs -->
+    <section id="process-tabs" class="dark-section tabs-section">
+      <div class="container">
+        <div class="tabs-header-block">
+          <div class="badge">// PRODUCT FEATURES</div>
+          <h2 class="tabs-headline">Engineered for autonomy</h2>
+          <p class="tabs-subtext">Go beyond simple chat interfaces. Armory provides the underlying architecture to build, test, and scale enterprise-grade agents.</p>
+        </div>
+
+        <div class="tabs-nav-bar" role="tablist">
+          <button class="tab-nav-btn" role="tab" aria-selected="false" aria-controls="tab-pnl-discovery" id="tab-btn-discovery">DISCOVERY</button>
+          <button class="tab-nav-btn active" role="tab" aria-selected="true" aria-controls="tab-pnl-analysis" id="tab-btn-analysis">ANALYSIS</button>
+          <button class="tab-nav-btn" role="tab" aria-selected="false" aria-controls="tab-pnl-training" id="tab-btn-training">TRAINING</button>
+          <button class="tab-nav-btn" role="tab" aria-selected="false" aria-controls="tab-pnl-deploy" id="tab-btn-deploy">DEPLOY</button>
+        </div>
+
+        <div class="tabs-panels-container">
+          
+          <!-- Discovery Panel -->
+          <div class="tab-panel" id="tab-pnl-discovery" role="tabpanel" aria-labelledby="tab-btn-discovery">
+            <div class="tab-panel-grid">
+              <div class="tab-visual-side">
+                <div class="mock-discovery-screen">
+                  <span class="mock-screen-title">Discovery Node Ingest</span>
+                  <div class="mock-bar-item" style="--w: 80%;">API Connectors</div>
+                  <div class="mock-bar-item" style="--w: 60%;">Web Crawler</div>
+                  <div class="mock-bar-item" style="--w: 90%;">Database Sync</div>
+                </div>
+              </div>
+              <div class="tab-text-side">
+                <h3>Discover and ingest datasets autonomously</h3>
+                <p>Armory identifies, maps, and schedules database and document ingest routes dynamically using reinforcement models.</p>
+                <button class="btn btn-secondary btn-sm" id="btn-discovery-action">Ingest Streams</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Analysis Panel (Active Default) -->
+          <div class="tab-panel active" id="tab-pnl-analysis" role="tabpanel" aria-labelledby="tab-btn-analysis">
+            <div class="tab-panel-grid">
+              <div class="tab-visual-side">
+                <div class="mock-analysis-screen">
+                  <div class="analysis-score-block">
+                    <span class="score-lbl">Your score</span>
+                    <span class="score-stars">★★★★★</span>
+                  </div>
+                  <div class="analysis-progress-bar">
+                    <div class="analysis-progress-fill" style="width: 85%"></div>
+                  </div>
+                  <div class="analysis-stats">
+                    <div class="stat-box"><span>9/10</span></div>
+                    <div class="stat-box"><span>8/10</span></div>
+                    <div class="stat-box"><span>100%</span></div>
+                    <div class="stat-box highlighted"><span>8.5</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-text-side">
+                <h3>Evaluate agent performance with surgical precision</h3>
+                <p>Get real-time scoring on accuracy, safety, and contextual relevance. Verify node states and track execution trees instantly.</p>
+                <div class="tab-cta-wrap">
+                  <div class="checkmark-circle"><img src="assets/svgs/chevron-right.svg" alt=""></div>
+                  <button class="btn btn-secondary btn-sm" id="btn-analysis-action">Score Metrics</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Training Panel -->
+          <div class="tab-panel" id="tab-pnl-training" role="tabpanel" aria-labelledby="tab-btn-training">
+            <div class="tab-panel-grid">
+              <div class="tab-visual-side">
+                <div class="mock-training-screen">
+                  <span class="mock-screen-title">Weight Optimization</span>
+                  <div class="training-loss-graph"></div>
+                </div>
+              </div>
+              <div class="tab-text-side">
+                <h3>Automated reinforcement and alignment</h3>
+                <p>Train nodes on specific compliance parameters. Optimize latency outputs and run parameter updates dynamically.</p>
+                <button class="btn btn-secondary btn-sm" id="btn-training-action">Optimize Weights</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Deploy Panel -->
+          <div class="tab-panel" id="tab-pnl-deploy" role="tabpanel" aria-labelledby="tab-btn-deploy">
+            <div class="tab-panel-grid">
+              <div class="tab-visual-side">
+                <div class="mock-deploy-screen">
+                  <span class="deploy-status-label">Uptime Edge</span>
+                  <span class="deploy-status-value">Active - 99.99%</span>
+                </div>
+              </div>
+              <div class="tab-text-side">
+                <h3>Deploy to low-latency edge gateways</h3>
+                <p>Ship agent graphs directly to geo-distributed endpoints in milliseconds. No server configuration required.</p>
+                <button class="btn btn-secondary btn-sm" id="btn-deploy-action">Deploy Graph</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Pricing Tier Matrix (Feature 1) -->
+    <section id="pricing" class="dark-section pricing-section">
+      <div class="container">
+        <div class="pricing-header-block">
+          <div class="badge">// PLANS</div>
+          <h2 class="pricing-headline">Select Your Power Scale</h2>
+          <p class="pricing-subtext">Flexible billing mapped to actual workflow volume. Compute values dynamically across three currencies.</p>
+        </div>
+
+        <!-- Matrix Controls: Performance-Isolated Switchers -->
+        <div class="pricing-controls">
+          
+          <!-- Billing Switcher -->
+          <div class="billing-switcher-wrapper">
+            <span class="switcher-label">Monthly</span>
+            <label class="switch" for="billing-toggle">
+              <input type="checkbox" id="billing-toggle" aria-label="Toggle between monthly and annual billing">
+              <span class="slider round"></span>
+            </label>
+            <span class="switcher-label">Annual</span>
+            <span class="discount-badge">Save 20%</span>
+          </div>
+
+          <!-- Currency Switcher buttons -->
+          <div class="currency-selector" role="group" aria-label="Select currency">
+            <button class="currency-btn active" data-currency="USD" id="curr-usd">USD ($)</button>
+            <button class="currency-btn" data-currency="EUR" id="curr-eur">EUR (€)</button>
+            <button class="currency-btn" data-currency="INR" id="curr-inr">INR (₹)</button>
+          </div>
+
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-grid">
+          
+          <!-- Card 1: Starter -->
+          <div class="pricing-card" id="pricing-card-starter">
+            <div class="pricing-card-header">
+              <h3>Starter</h3>
+              <p>For developers and test pipelines.</p>
+              <div class="price-block">
+                <span class="currency-symbol" id="symbol-starter">$</span>
+                <span class="price-val" id="price-starter">29.00</span>
+                <span class="billing-period" id="period-starter">/mo</span>
+              </div>
+            </div>
+            <div class="pricing-card-body">
+              <ul class="pricing-features">
+                <li><span>1M</span> tokens included / mo</li>
+                <li><span>5</span> active agent nodes</li>
+                <li>Standard latency priority</li>
+                <li>Core visual canvas tool</li>
+              </ul>
+              <a href="#" class="btn btn-secondary btn-full" id="btn-price-starter">Start Building</a>
+            </div>
+          </div>
+
+          <!-- Card 2: Professional (Featured) -->
+          <div class="pricing-card featured" id="pricing-card-professional">
+            <div class="pricing-card-header">
+              <div class="featured-badge">RECOMMENDED</div>
+              <h3>Professional</h3>
+              <p>For scaling production environments.</p>
+              <div class="price-block">
+                <span class="currency-symbol" id="symbol-professional">$</span>
+                <span class="price-val" id="price-professional">79.00</span>
+                <span class="billing-period" id="period-professional">/mo</span>
+              </div>
+            </div>
+            <div class="pricing-card-body">
+              <ul class="pricing-features">
+                <li><span>10M</span> tokens included / mo</li>
+                <li><span>25</span> active agent nodes</li>
+                <li>High latency priority (SLA)</li>
+                <li>Custom API integrations</li>
+                <li>Advanced telemetry dashboards</li>
+              </ul>
+              <a href="#" class="btn btn-primary btn-full" id="btn-price-professional">Scale Production</a>
+            </div>
+          </div>
+
+          <!-- Card 3: Enterprise -->
+          <div class="pricing-card" id="pricing-card-enterprise">
+            <div class="pricing-card-header">
+              <h3>Enterprise</h3>
+              <p>For massive organizational data scales.</p>
+              <div class="price-block">
+                <span class="currency-symbol" id="symbol-enterprise">$</span>
+                <span class="price-val" id="price-enterprise">199.00</span>
+                <span class="billing-period" id="period-enterprise">/mo</span>
+              </div>
+            </div>
+            <div class="pricing-card-body">
+              <ul class="pricing-features">
+                <li>Custom monthly token limits</li>
+                <li>Unlimited active agent nodes</li>
+                <li>Dedicated SLA contracts</li>
+                <li>Custom model weight tuning</li>
+                <li>24/7 priority developer support</li>
+              </ul>
+              <a href="#" class="btn btn-secondary btn-full" id="btn-price-enterprise">Contact Sales</a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 8: Integrations -->
+    <section id="integrations" class="dark-section integrations-section">
+      <div class="container">
+        <div class="badge">// INTEGRATIONS</div>
+        <h2 class="integrations-title">Armory bridges the gap between your data and your tools. Deploy agents that live where you work, from Slack to GitHub and beyond.</h2>
+        
+        <div class="integrations-grid">
+          <div class="integration-logo-card"><span>AI</span></div>
+          <div class="integration-logo-card"><span>aws</span></div>
+          <div class="integration-logo-card"><div class="microsoft-logo"></div></div>
+          <div class="integration-logo-card"><span>bolt</span></div>
+          <div class="integration-logo-card"><span>meta</span></div>
+          <div class="integration-logo-card"><span>slack</span></div>
+          <div class="integration-logo-card"><span>github</span></div>
+          <div class="integration-logo-card"><span>notion</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Testimonials -->
+    <section id="testimonials" class="light-section testimonials-section">
+      <div class="container">
+        <div class="badge dark-badge">// TESTIMONIALS</div>
+        <h2 class="section-title text-dark">Trusted by the pioneers</h2>
+        <p class="section-subtitle text-dark-muted">From high-growth startups to enterprise research labs, Armory is the chosen infrastructure for teams building the next era of AI.</p>
+        
+        <div class="testimonials-grid">
+          
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="company-name">Vertex Labs</span>
+              <span class="rating-stars">★★★★★</span>
+            </div>
+            <h3>Infrastructure that finally scales</h3>
+            <p>The reliability of Armory is unmatched. We've migrated our entire neural pipeline to their edge nodes with zero downtime for our users.</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="company-name">FlowState AI</span>
+              <span class="rating-stars">★★★★★</span>
+            </div>
+            <h3>Saved us months of R&D</h3>
+            <p>Instead of building our own agent logic from scratch, we used Armory. We went from a prototype to a global production launch in weeks.</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="company-name">Neural Sync</span>
+              <span class="rating-stars">★★★★★</span>
+            </div>
+            <h3>Precision in every inference</h3>
+            <p>The observability tools allow us to monitor agent accuracy in real-time. It has become a vital part of our model evaluation workflow.</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="company-name">Sentinel Ops</span>
+              <span class="rating-stars">★★★★★</span>
+            </div>
+            <h3>Enterprise-grade by default</h3>
+            <p>The node-based builder is a game changer for our team. Even our non-technical stakeholders can now help map out complex agent behaviors.</p>
+          </div>
+
+        </div>
+
+        <!-- Client logos band -->
+        <div class="client-logos-band">
+          <span>armory</span>
+          <span>United Healthcare</span>
+          <span>aetna</span>
+          <span>cigna</span>
+          <span>Anthem</span>
+          <span>CVS pharmacy</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: FAQ Section -->
+    <section id="faq" class="light-section faq-section">
+      <div class="container faq-container">
+        <!-- Left Side -->
+        <div class="faq-text-side">
+          <div class="badge dark-badge">// FAQ</div>
+          <h2 class="faq-title text-dark">Common inquiries</h2>
+          <p class="faq-desc-text text-dark-muted">Everything you need to know about deploying, scaling, and securing your neural agents with Armory. Can't find an answer?</p>
+          <a href="#" class="btn btn-secondary btn-dark-outline" id="btn-faq-contact">
+            <img src="assets/svgs/link-solid.svg" class="btn-icon" alt="">
+            Contact Us
+          </a>
+        </div>
+        
+        <!-- Right Side: FAQ Accordion with tabs -->
+        <div class="faq-accordion-side">
+          <div class="faq-tabs-nav" role="tablist">
+            <button class="faq-tab-btn active" role="tab" aria-selected="true" id="faq-tab-btn-overview">Overview</button>
+            <button class="faq-tab-btn" role="tab" aria-selected="false" id="faq-tab-btn-security">Security</button>
+            <button class="faq-tab-btn" role="tab" aria-selected="false" id="faq-tab-btn-protocols">Protocols</button>
+            <button class="faq-tab-btn" role="tab" aria-selected="false" id="faq-tab-btn-licensing">Licensing</button>
+          </div>
+
+          <div class="faq-accordion-wrapper" id="faq-accordion">
+            
+            <div class="faq-item">
+              <button class="faq-header expanded" id="faq-hdr-0">
+                <span class="faq-header-txt">What is the Armory platform?</span>
+                <span class="faq-icon-toggle"></span>
+              </button>
+              <div class="faq-panel" id="faq-pnl-0">
+                <div class="faq-panel-content">
+                  Armory is a specialized infrastructure for building and deploying custom AI agents. We provide the neural logic and edge nodes required to run autonomous workflows at enterprise scale.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header" id="faq-hdr-1">
+                <span class="faq-header-txt">Who is this template designed for?</span>
+                <span class="faq-icon-toggle"></span>
+              </button>
+              <div class="faq-panel" id="faq-pnl-1">
+                <div class="faq-panel-content">
+                  This platform is built for developers, engineers, and product organizations looking to transition from standard chat models to robust, multi-step autonomous logic graphs.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header" id="faq-hdr-2">
+                <span class="faq-header-txt">Does Armory provide pre-built agents?</span>
+                <span class="faq-icon-toggle"></span>
+              </button>
+              <div class="faq-panel" id="faq-pnl-2">
+                <div class="faq-panel-content">
+                  Yes, we offer multiple pre-built templates for document ingest, semantic lookup, security auditing, and automated data synchronization.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header" id="faq-hdr-3">
+                <span class="faq-header-txt">How does it differ from a standard chatbot?</span>
+                <span class="faq-icon-toggle"></span>
+              </button>
+              <div class="faq-panel" id="faq-pnl-3">
+                <div class="faq-panel-content">
+                  Unlike chatbots that respond to a single query, Armory agents execute graphs of logic, make decisions, connect to APIs, handle errors, and execute loops autonomously.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer dark-section">
+    <div class="container footer-container">
+      
+      <!-- Newsletter Row -->
+      <div class="footer-newsletter-row">
+        <div class="newsletter-txt-side">
+          <div class="badge">// GET STARTED</div>
+          <h2>Get smarter about AI systems</h2>
+          <p>Weekly insights on automation, AI workflows, and real builds. No fluff, just what works.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-subscribe">
+          <input type="email" placeholder="jane@framer.com" required aria-label="Email address">
+          <button type="submit" class="btn btn-secondary">
+            <img src="assets/svgs/cube-16-solid.svg" class="btn-icon" alt="">
+            Subscribe
+          </button>
+        </form>
+      </div>
+
+      <!-- Links Grid Row -->
+      <div class="footer-links-row">
+        <div class="footer-brand-side">
+          <div class="footer-logo">
+            <svg class="logo-icon" viewBox="0 0 24 24" width="30" height="30">
+              <path fill="currentColor" d="M12 2L2 22h9V12h2v10h9L12 2z"/>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="footer-link-col">
+          <h4>QUICK LINKS</h4>
+          <a href="#hero">Home</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#case-studies">Projects</a>
+          <a href="#testimonials">Articles</a>
+        </div>
+        
+        <div class="footer-link-col">
+          <h4>COMPANY</h4>
+          <a href="#hero">About Us</a>
+          <a href="#case-studies">Contact Us</a>
+          <a href="#pricing">Book A Call</a>
+          <a href="#bento-features">More Templates</a>
+        </div>
+
+        <div class="footer-link-col">
+          <h4>POLICIES</h4>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+          <div class="footer-social-icons">
+            <a href="#" aria-label="X / Twitter"><img src="assets/svgs/chevron-right.svg" alt=""></a>
+            <a href="#" aria-label="LinkedIn"><img src="assets/svgs/link-solid.svg" alt=""></a>
+            <a href="#" aria-label="YouTube"><img src="assets/svgs/arrow-trending-up.svg" alt=""></a>
+            <a href="#" aria-label="Instagram"><img src="assets/svgs/cog-8-tooth.svg" alt=""></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Giant Brand Text at the bottom -->
+      <div class="footer-giant-brand-text">
+        armory
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
